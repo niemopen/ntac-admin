@@ -4,7 +4,8 @@
 
 
 ## Meeting minutes
-* [2026-11-10 (draft)](docs/2026-11-10-minutes.md) - tokens, NDR 6.1
+* [2026-11-24 (draft)](docs/2026-11-24-minutes.md) - tokens, NDR 6.1, GTRI work
+* [2026-11-10](docs/2026-11-10-minutes.md) - tokens, NDR 6.1
 * [2026-10-27](docs/2026-10-27-minutes.md) - SSGT migration
 * [2026-10-13](docs/2026-10-13-minutes.md) - tokens, RDF 1.2
 * [2026-09-29](docs/2026-09-29-minutes.md) - tools, priorities
